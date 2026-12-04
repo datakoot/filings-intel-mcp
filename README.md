@@ -1,5 +1,7 @@
 # Filings Intel MCP — by Datakoot
 
+[![datakoot/filings-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/filings-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/filings-intel-mcp)
+
 SEC EDGAR for AI agents — as MCP tools your agent can call mid-task to research a US public company's filings, financials and insider activity. No API keys.
 
 ## Tools
