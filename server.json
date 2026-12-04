@@ -3,7 +3,24 @@
   "name": "com.datakoot/sec-edgar-filings",
   "title": "Filings Intel MCP",
   "description": "SEC EDGAR filings for AI agents: company lookup, filings, financials, insider trades. No keys.",
-  "version": "2.1.0",
+  "websiteUrl": "https://datakoot.com/filings-intel",
+  "icons": [
+    {
+      "src": "https://datakoot.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://datakoot.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "2.1.1",
   "repository": {
     "url": "https://github.com/datakoot/filings-intel-mcp",
     "source": "github"
