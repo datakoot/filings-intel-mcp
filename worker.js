@@ -470,7 +470,7 @@ async function dkGate(request, env) {
     if (!pro) {
       try {
         var __dkSure = false; const vr = await fetch("https://api.polar.sh/v1/customer-portal/license-keys/validate", {
-          method: "POST", headers: { "Content-Type": "application/json" },
+          method: "POST", headers: { "Content-Type": "application/json", "Polar-Version": "2026-10" },
           body: JSON.stringify({ key: key, organization_id: DK_POLAR_ORG }),
         }); __dkSure = vr.ok || vr.status === 400 || vr.status === 404 || vr.status === 422;
         if (vr.ok) { const _pd = await vr.json().catch(() => null); pro = !!(_pd && (!("status" in _pd) || _pd.status === "granted")); if (pro && env.RL) { try { await env.RL.put("pk:" + (await dkSha96("dk1:" + key)), "1", { expirationTtl: 3600 }); } catch (e) {} } }
